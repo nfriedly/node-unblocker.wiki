@@ -29,3 +29,5 @@ This will require a serializeable url rewriter (or, I suppose, an API)
 WebSockets and absolute paths may need to have their protocol changed to mach whatever the proxy supports
 
 postMessage could be wrapped to send messages to "*", and wrap them in something to identify what the originating domain should be (?)
+
+# Proxy srcset attribute
