@@ -13,6 +13,9 @@ Current implementation, just needs to be de-coupled from existing code
 ## Subdomain + Path based
 Move the domain portion of the url into the subdomain, optionally drop the path prefix.
 
+## Base64
+Like path-based, but obscured
+
 
 # Websocket support
 The proxy should recognize websocket requests and transparently forward the data
