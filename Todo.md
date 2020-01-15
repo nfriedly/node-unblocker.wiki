@@ -34,4 +34,8 @@ WebSockets and absolute paths may need to have their protocol changed to mach wh
 
 postMessage could be wrapped to send messages to "*", and wrap them in something to identify what the originating domain should be (?)
 
+pushState/popState could be wrapped for anything with a path-prefix
+
+window.location cannot be wrapped :/
+
 # Proxy srcset attribute
