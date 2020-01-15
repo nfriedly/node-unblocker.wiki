@@ -13,6 +13,10 @@ Current implementation, just needs to be de-coupled from existing code
 ## Subdomain + Path based
 Move the domain portion of the url into the subdomain, optionally drop the path prefix.
 
+Will need to either force HTTP (and perhaps use a querystring to request HTTPS at the destination) or else needs an HTTPS wildcard certificate and some kind of escaping for dots in URLs.
+
+Simple escaping: convert `-` to `--`, convert `.` to `-`. Relatively pretty urls, but may break on subdomains that have dashes at the beginning or end. Also, need to be careful about xn--* punnycode domains. Maybe de-punnycode everything first?
+
 ## Base64
 Like path-based, but obscured
 
