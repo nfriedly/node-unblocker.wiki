@@ -26,7 +26,7 @@ The proxy should recognize websocket requests and transparently forward the data
 
 
 # Client script
-Inject a script at the top of the page that will wrap XMLHttpRequest, fetch, WebSockets, etc to ensure the urls go through the proxy.
+Inject a script at the top of the page that will wrap XMLHttpRequest, fetch, WebSockets, history, etc to ensure the urls go through the proxy.
 
 This will require a serializeable url rewriter (or, I suppose, an API)
 
