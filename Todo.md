@@ -22,11 +22,11 @@ Like path-based, but obscured
 
 
 # Websocket support
-The proxy should recognize websocket requests and transparently forward the data
+The proxy should recognize websocket requests and transparently forward the data. ([#118](https://github.com/nfriedly/node-unblocker/issues/118))
 
 
 # Client script
-Inject a script at the top of the page that will wrap XMLHttpRequest, fetch, WebSockets, history ([#47](https://github.com/nfriedly/node-unblocker/issues/47)), etc to ensure the urls go through the proxy.
+Inject a script at the top of the page that will wrap XMLHttpRequest, fetch, WebSockets ([#118](https://github.com/nfriedly/node-unblocker/issues/118)), history ([#47](https://github.com/nfriedly/node-unblocker/issues/47)), etc to ensure the urls go through the proxy.
 
 This will require a serializeable url rewriter (or, I suppose, an API)
 
