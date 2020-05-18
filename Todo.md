@@ -18,7 +18,7 @@ Will need to either force HTTP (and perhaps use a querystring to request HTTPS a
 Simple escaping: convert `-` to `--`, convert `.` to `-`. Relatively pretty urls, but may break on subdomains that have dashes at the beginning or end. Also, need to be careful about xn--* punnycode domains. Maybe de-punnycode everything first?
 
 ## Base64
-Like path-based, but obscured
+Like path-based, but obscured ([#141](https://github.com/nfriedly/node-unblocker/issues/141))
 
 
 # Websocket support
