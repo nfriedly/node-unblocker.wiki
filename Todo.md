@@ -22,7 +22,7 @@ Like path-based, but obscured ([#141](https://github.com/nfriedly/node-unblocker
 
 
 # Websocket support
-The proxy should recognize websocket requests and transparently forward the data. ([#118](https://github.com/nfriedly/node-unblocker/issues/118))
+The proxy should recognize websocket requests and transparently forward the data. ([#118](https://github.com/nfriedly/node-unblocker/issues/118)) - Work-in-progress at https://github.com/nfriedly/node-unblocker/pull/137
 
 
 # Client script
