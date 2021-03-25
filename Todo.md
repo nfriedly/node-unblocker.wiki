@@ -69,3 +69,11 @@ And use eslint-plugin-node to enforce it.
 # Enable `async` middleware
 
 Would make things like the youtube plugin simpler
+
+# Modernize the JS
+
+ES Modules, `classes`, `const`, etc. 
+
+This was initially written for Node.js v0.2 and it kind of shows in places...
+
+Client scripts will be a little bit more tricky and may require the use of something like esbuild.
