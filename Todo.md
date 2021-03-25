@@ -57,3 +57,11 @@ Client scripts and meta robots could both use this.
 # Parse contents instead of using regex'es
 
 This would make it simpler for, e.g. something targeting CSS or JS to operate both on standalone files and chunks embedded into HTML.
+
+# change `data.url` from a string to a `URL` instance
+
+It currently gets parsed a bunch of times by different pieces of middleware
+
+# Declare minimum node version
+
+And use eslint-plugin-node to enforce it.
