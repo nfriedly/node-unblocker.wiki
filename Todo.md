@@ -2,6 +2,7 @@ Notes to self on future development
 
 # Pluggable URL rewriters
 
+* To allow base64 encoding and the like
 * Will need a couple of pre-flight methods to determine if a url should be proxied and to handle 404's (maybe those can be one in the same?)
 * Will need to provide rewrite logic to other parts of the proxy such as the actual url-rewriter
   * Logic will need to be serializable for eventual client script support
