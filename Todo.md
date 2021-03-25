@@ -39,6 +39,21 @@ postMessage could be wrapped to send messages to "*", and wrap them in something
 
 pushState/popState could be wrapped for anything with a path-prefix
 
-window.location cannot be wrapped :/
+`window.location` cannot be wrapped, but perhaps scripts can be wrapped and given proxies for `window` and `location` (and `document`, for `document.cookie`)
 
-# Proxy srcset attribute
+# Proxy the `srcset` attribute
+
+It's just a list of urls, should be fairly straightforward. Would be easier with proper parsing rather than regex's. https://developer.mozilla.org/en-US/docs/Web/HTML/Element/img#attr-srcset ([#77](https://github.com/nfriedly/node-unblocker/issues/77))
+
+# Get smarter about content-types
+
+Some middleware should operate on html (only), some on html + css, some on js, etc. Some middleware, such as compression should operate if any other middleware is used.
+So, we need to allow the categories of content-types to be configurable, and then allow middleware to specify which categories it should work on, with a special "all of the above" category that includes anything that any other middleware needs to touch.
+
+# Make a "inject into `<head>` once" helper
+
+Client scripts and meta robots could both use this.
+
+# Parse contents instead of using regex'es
+
+This would make it simpler for, e.g. something targeting CSS or JS to operate both on standalone files and chunks embedded into HTML.
