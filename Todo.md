@@ -65,3 +65,7 @@ It currently gets parsed a bunch of times by different pieces of middleware
 # Declare minimum node version
 
 And use eslint-plugin-node to enforce it.
+
+# Enable `async` middleware
+
+Would make things like the youtube plugin simpler
