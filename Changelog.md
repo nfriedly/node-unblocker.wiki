@@ -1,5 +1,3 @@
-# Unblocker Changelog
-
 # v2.2.0
 * WebSocket proxying support
 
