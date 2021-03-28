@@ -1,8 +1,29 @@
-# v2.2.0
+## v2.2.0
 * WebSocket proxying support
+* Fixed a usage of the buffer API that was actually safe but triggered warnings
 
-# v2.1.0
-// todo
+## v2.1.0
+* Added a youtube rewriting example
+
+### v2.0.9
+* Fix bug with URLs in JavaScript ([#158](https://github.com/nfriedly/node-unblocker/pull/158))
+
+### v2.0.8
+//todo
+
+### v2.0.7
+
+### v2.0.6
+
+### v2.0.5
+
+### v2.0.4
+
+### v2.0.3
+
+### v2.0.2
+
+### v2.0.1
 
 # v2.0.0
 * BREAKING: bumped minimum node.js version from 4.3 to 6 due to dependency requirements
