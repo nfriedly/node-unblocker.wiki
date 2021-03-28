@@ -77,3 +77,11 @@ ES Modules, `classes`, `const`, etc.
 This was initially written for Node.js v0.2 and it kind of shows in places...
 
 Client scripts will be a little bit more tricky and may require the use of something like esbuild.
+
+# breaking changes for v3
+
+* Bump the minimum node.js version, at least 10, maybe newer
+* Switch data.url to a URL object
+* use ES Modules (what's the min node.js version for that?)
+* use real parsers instead of regexp?
+* rework how processContentTypes works
