@@ -1,3 +1,5 @@
+Each version may be assumed to include dependency updates. Additionally, documentation, testing, formating / linting, and some example changes may be omitted from the changelog.
+
 ## v2.2.0
 * WebSocket proxying support
 * Fixed a usage of the buffer API that was actually safe but triggered warnings
@@ -9,21 +11,31 @@
 * Fix bug with URLs in JavaScript ([#158](https://github.com/nfriedly/node-unblocker/pull/158))
 
 ### v2.0.8
-//todo
+* Don't decode and re-encode cookie values (?)
 
 ### v2.0.7
+* Don't decode and re-encode cookie values (?)
+* Only write meta robots when content type is HTML ([#154](https://github.com/nfriedly/node-unblocker/pull/154))
 
 ### v2.0.6
+* Correct handling of Accept-Encoding headers ([#151](https://github.com/nfriedly/node-unblocker/issues/151))
 
 ### v2.0.5
+* No longer testing against node.js 6 due to dev dependency minimums
 
 ### v2.0.4
+(No functional changes)
 
 ### v2.0.3
+* Accept urls with merged slashes ([#130](https://github.com/nfriedly/node-unblocker/issues/130))
 
 ### v2.0.2
+* Added blacklist example
+* Tweaked whitelist example
 
 ### v2.0.1
+* Added whitelist example
+* Added custom user-agent example
 
 # v2.0.0
 * BREAKING: bumped minimum node.js version from 4.3 to 6 due to dependency requirements
