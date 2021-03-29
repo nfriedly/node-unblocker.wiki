@@ -1,15 +1,15 @@
 Each version may be assumed to include dependency updates. Additionally, documentation, testing, formatting / linting, and some example changes may be omitted from the changelog.
 
 ## v2.3.0
-* Wrap the browser fetch() api to ensure requests are sent through the proxy
-* Wrap the history pushState() and replaceState() methods in the browser to prevent sites from breaking the URL
-* Wrap element creation to correct src & href attributs
-* Wrap about:blank iframe insertion to ensure global APIs are wrapped in iframes also.
+* Wrap the browser `fetch()` api to ensure requests are sent through the proxy
+* Wrap the `history.pushState()` and `replaceState()` methods in the browser to prevent sites from breaking the URL
+* Wrap element creation to correct `src` & `href` attributes
+* Wrap about:blank `<iframe>` insertion to ensure global APIs are wrapped in iframes also
 
 ## v2.2.0
-* WebSocket proxying support & constructor wrapping in the browser
-* XMLHttpRequest wrapping to ensure all requests are sent through proxy
-* Fixed a usage of the buffer API that was actually safe but triggered warnings
+* `WebSocket` proxying support & constructor wrapping in the browser
+* `XMLHttpRequest` wrapping to ensure all requests are sent through proxy
+* Fixed a usage of the `buffer` API that was actually safe but triggered warnings
 
 ## v2.1.0
 * Added a youtube rewriting example
