@@ -1,4 +1,4 @@
-Each version may be assumed to include dependency updates. Additionally, documentation, testing, formating / linting, and some example changes may be omitted from the changelog.
+Each version may be assumed to include dependency updates. Additionally, documentation, testing, formatting / linting, and some example changes may be omitted from the changelog.
 
 ## v2.3.0
 * Wrap the browser fetch() api to ensure requests are sent through the proxy
