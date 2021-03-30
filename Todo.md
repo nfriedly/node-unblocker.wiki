@@ -21,25 +21,14 @@ Simple escaping: convert `-` to `--`, convert `.` to `-`. Relatively pretty urls
 ## Base64
 Like path-based, but obscured ([#141](https://github.com/nfriedly/node-unblocker/issues/141))
 
+# Client scripts
 
-# Websocket support
-The proxy should recognize websocket requests and transparently forward the data. ([#118](https://github.com/nfriedly/node-unblocker/issues/118))
+* postMessage could be wrapped to send messages to "*", and wrap them in something to identify what the originating domain should be (?)
 
-Work-in-progress at https://github.com/nfriedly/node-unblocker/pull/137
+* `window.location` cannot be wrapped, but perhaps scripts can be wrapped and given proxies for `window` and `location` or, alternatively, parsing and rewriting JavaScript as it passes through the proxy. - This might fix [#149](https://github.com/nfriedly/node-unblocker/issues/149) and [#162](https://github.com/nfriedly/node-unblocker/issues/162)
+  * ditto for fixing the domain/path on writes to `document.cookie`
 
-
-# Client script
-Inject a script at the top of the page that will wrap XMLHttpRequest, fetch, WebSockets ([#118](https://github.com/nfriedly/node-unblocker/issues/118)), history ([#47](https://github.com/nfriedly/node-unblocker/issues/47)), etc to ensure the urls go through the proxy.
-
-This will require a serializeable url rewriter (or, I suppose, an API)
-
-WebSockets and absolute paths may need to have their protocol changed to mach whatever the proxy supports
-
-postMessage could be wrapped to send messages to "*", and wrap them in something to identify what the originating domain should be (?)
-
-pushState/popState could be wrapped for anything with a path-prefix
-
-`window.location` cannot be wrapped, but perhaps scripts can be wrapped and given proxies for `window` and `location` (and `document`, for `document.cookie`)
+* DOM Mutation Observer to detect changes and fixup urls - https://developer.mozilla.org/en-US/docs/Web/API/MutationObserver
 
 # Proxy the `srcset` attribute
 
@@ -54,17 +43,17 @@ So, we need to allow the categories of content-types to be configurable, and the
 
 Client scripts and meta robots could both use this.
 
-# Parse contents instead of using regex'es
+# Parse contents instead of using RegExs
 
 This would make it simpler for, e.g. something targeting CSS or JS to operate both on standalone files and chunks embedded into HTML.
+
+* This is a good candidate for HTML https://github.com/inikulin/parse5/blob/master/packages/parse5-html-rewriting-stream/docs/index.md 
+* Not sure about CSS, maybe just stick with RegExs for now
+* Hopefully we can just wrap JS and avoid the need to parse it entirely.
 
 # change `data.url` from a string to a `URL` instance
 
 It currently gets parsed a bunch of times by different pieces of middleware
-
-# Declare minimum node version
-
-And use eslint-plugin-node to enforce it.
 
 # Enable `async` middleware
 
@@ -78,10 +67,12 @@ This was initially written for Node.js v0.2 and it kind of shows in places...
 
 Client scripts will be a little bit more tricky and may require the use of something like esbuild.
 
-# breaking changes for v3
+Modules would bump the minimum node.js version to 13 unless a flag is passed in
 
-* Bump the minimum node.js version, at least 10, maybe newer
+# Breaking changes for v3
+
+* Bump the minimum node.js version, at least 10, maybe 14
 * Switch data.url to a URL object
-* use ES Modules (what's the min node.js version for that?)
-* use real parsers instead of regexp?
+* use ES Modules (node.js 13 is the minimum version for unflagged es modules)
+* use real parsers instead of regexp? - this might be do-able without a breaking change
 * rework how processContentTypes works
