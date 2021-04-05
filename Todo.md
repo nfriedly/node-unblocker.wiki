@@ -76,6 +76,7 @@ Modules would bump the minimum node.js version to 13 unless a flag is passed in
 * more fleshed-out youtube wrapper - at least implement search
 * pollyfill.io for URL & array.includes
   * Might want to also add a object + copy + setTimeout comparison if `Proxy` isn't available?
+* fastify
 
 # Breaking changes for v3
 
