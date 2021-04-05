@@ -70,10 +70,12 @@ Client scripts will be a little bit more tricky and may require the use of somet
 
 Modules would bump the minimum node.js version to 13 unless a flag is passed in
 
-# New Examples & Example Improvements
+# New Examples & Improvements
 
 * DNS-base adblocker
 * more fleshed-out youtube wrapper - at least implement search
+* pollyfill.io for URL & array.includes
+  * Might want to also add a object + copy + setTimeout comparison if `Proxy` isn't available?
 
 # Breaking changes for v3
 
