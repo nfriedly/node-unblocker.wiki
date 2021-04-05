@@ -70,6 +70,11 @@ Client scripts will be a little bit more tricky and may require the use of somet
 
 Modules would bump the minimum node.js version to 13 unless a flag is passed in
 
+# New Examples & Example Improvements
+
+* DNS-base adblocker
+* more fleshed-out youtube wrapper - at least implement search
+
 # Breaking changes for v3
 
 * Bump the minimum node.js version, at least 10, maybe 14
