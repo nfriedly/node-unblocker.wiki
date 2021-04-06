@@ -77,6 +77,7 @@ Modules would bump the minimum node.js version to 13 unless a flag is passed in
 * pollyfill.io for URL & array.includes
   * Might want to also add a object + copy + setTimeout comparison if `Proxy` isn't available?
 * fastify
+* cross-user caching for things that have to be parsed (I'm looking at you, 7.7mb youtube js file!)
 
 # Breaking changes for v3
 
