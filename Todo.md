@@ -81,8 +81,8 @@ Modules would bump the minimum node.js version to 13 unless a flag is passed in
 
 # Breaking changes for v3
 
-* Bump the minimum node.js version, at least 10, maybe 14
-* Switch data.url to a URL object
-* use ES Modules (node.js 13 is the minimum version for unflagged es modules)
-* use real parsers instead of regexp? - this might be do-able without a breaking change
-* rework how processContentTypes works
+* [x] Bump the minimum node.js version, at least 10, maybe 14
+* [x] Switch data.url to a URL object
+* [ ] use ES Modules (node.js 13 is the minimum version for unflagged es modules)
+* [ ] use real parsers instead of regexp? - this might be do-able without a breaking change
+* [ ] rework how processContentTypes works
