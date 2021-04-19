@@ -88,3 +88,4 @@ Modules would bump the minimum node.js version to 13 unless a flag is passed in
 * [ ] use real js parser - not likely
 * [ ] use a real css parser - maybe?
 * [ ] rework how processContentTypes works
+* [ ] split client js into multiple files and set up a bundler
