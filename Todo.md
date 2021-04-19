@@ -84,5 +84,7 @@ Modules would bump the minimum node.js version to 13 unless a flag is passed in
 * [x] Bump the minimum node.js version, at least 10, maybe 14
 * [x] Switch data.url to a URL object
 * [ ] use ES Modules (node.js 13 is the minimum version for unflagged es modules)
-* [ ] use real parsers instead of regexp? - this might be do-able without a breaking change
+* [x] use real html parser instead of regexp
+* [ ] use real js parser - not likely
+* [ ] use a real css parser - maybe?
 * [ ] rework how processContentTypes works
