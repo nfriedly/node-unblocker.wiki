@@ -83,9 +83,18 @@ Modules would bump the minimum node.js version to 13 unless a flag is passed in
 
 * [x] Bump the minimum node.js version, at least 10, maybe 14
 * [x] Switch data.url to a URL object
-* [ ] use ES Modules (node.js 13 is the minimum version for unflagged es modules)
 * [x] use real html parser instead of regexp
+* [ ] rework how `processContentTypes` works and/or deprecate it
+* [ ] split client js into multiple files and set up a bundler
+* [ ] remove the `standardMiddleware` configuration option
+
+Maybe:
+
+* [ ] rework configuration:
+  * separate configuration objects for each module, with `false` = off and `true` = default config
+  * add a `origin` option that supersedes `host`
+* [ ] add an event-based system to allow custom middleware to hook into different portions
+  * make default spots for `requestMiddleware` and `responseMiddleware`
+* [ ] use ES Modules
 * [ ] use real js parser - not likely
 * [ ] use a real css parser - maybe?
-* [ ] rework how processContentTypes works
-* [ ] split client js into multiple files and set up a bundler
