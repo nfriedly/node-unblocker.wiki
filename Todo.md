@@ -47,6 +47,8 @@ Client scripts and meta robots could both use this.
 
 # handle Access-Control-Allow-Origin headers
 
+Need to be a little bit careful about this one to ensure it doesn't enable anything nasty
+
 # Enable `async` middleware
 
 Would make things like the youtube plugin simpler
