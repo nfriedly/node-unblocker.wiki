@@ -1,6 +1,6 @@
 Notes to self on future development
 
-# Pluggable URL rewriters
+# Pluggable URL rewriters (WIP)
 
 To allow base64 encoding and the like.
 
@@ -44,25 +44,15 @@ So, we need to allow the categories of content-types to be configurable, and the
 
 Client scripts and meta robots could both use this.
 
-# Parse contents instead of using RegExs
-
-This would make it simpler for, e.g. something targeting CSS or JS to operate both on standalone files and chunks embedded into HTML.
-
-* This is a good candidate for HTML https://github.com/inikulin/parse5/blob/master/packages/parse5-html-rewriting-stream/docs/index.md 
-* Not sure about CSS, maybe just stick with RegExs for now
-* Hopefully we can just wrap JS and avoid the need to parse it entirely.
-
-# change `data.url` from a string to a `URL` instance
-
-It currently gets parsed a bunch of times by different pieces of middleware
+# handle Access-Control-Allow-Origin headers
 
 # Enable `async` middleware
 
 Would make things like the youtube plugin simpler
 
-# Modernize the JS
+# Modernize the JS (WIP)
 
-ES Modules, `classes`, `const`, etc. 
+ES Modules, `classes`, `const`, etc.
 
 This was initially written for Node.js v0.2 and it kind of shows in places...
 
