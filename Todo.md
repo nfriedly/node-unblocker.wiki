@@ -8,6 +8,7 @@ To allow base64 encoding and the like.
 * Will need to provide rewrite logic to other parts of the proxy such as the actual url-rewriter
   * Logic will need to be serializable for eventual client script support
 * Will need to provide domain and path logic to cookies
+* Might need to provide a way to provide a disallow rule for robots.txt
 
 ### Path-based
 Current implementation, just needs to be de-coupled from existing code
@@ -59,6 +60,10 @@ This was initially written for Node.js v0.2 and it kind of shows in places...
 Client scripts will be a little bit more tricky and may require the use of something like esbuild.
 
 Modules would bump the minimum node.js version to 13 unless a flag is passed in
+
+# Robots.txt
+
+* Would need to play nice with the url wrapper to know what to disallow.
 
 # New Examples & Improvements
 
