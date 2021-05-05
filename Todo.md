@@ -85,8 +85,15 @@ Modules would bump the minimum node.js version to 13 unless a flag is passed in
 * [ ] split client js into multiple files and set up a bundler
 * [x] remove the `standardMiddleware` configuration option
 
-Maybe:
+Other changes for v3
+* [ ] make context an event emitter
+  * [ ] move html events to context
+* [ ] Organize the files better
+* [ ] Tests for client scripts
 
+Maybe:
+* [ ]  make the url wrapper emit events that cookies can hook into unstead of having to unwrap and re-write urls (?)
+* [ ] figure out how to avoid needing both global and per-request instances of url wrapper - maybe static methods for the global one?
 * [ ] rework configuration:
   * separate configuration objects for each module, with `false` = off and `true` = default config
   * add a `origin` option that supersedes `host`
