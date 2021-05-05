@@ -81,9 +81,9 @@ Modules would bump the minimum node.js version to 13 unless a flag is passed in
 * [x] Bump the minimum node.js version, at least 10, maybe 14
 * [x] Switch data.url to a URL object
 * [x] use real html parser instead of regexp
-* [ ] rework how `processContentTypes` works and/or deprecate it
+* [x] rework how `processContentTypes` works and/or deprecate it
 * [ ] split client js into multiple files and set up a bundler
-* [ ] remove the `standardMiddleware` configuration option
+* [x] remove the `standardMiddleware` configuration option
 
 Maybe:
 
