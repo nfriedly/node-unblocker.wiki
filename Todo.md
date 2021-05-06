@@ -82,6 +82,7 @@ Modules would bump the minimum node.js version to 13 unless a flag is passed in
 * [x] Switch data.url to a URL object
 * [x] use real html parser instead of regexp
 * [x] rework how `processContentTypes` works and/or deprecate it
+  * [ ] look into https://github.com/jshttp/type-is
 * [ ] split client js into multiple files and set up a bundler
 * [x] remove the `standardMiddleware` configuration option
 
