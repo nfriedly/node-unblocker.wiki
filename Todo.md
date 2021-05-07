@@ -100,6 +100,6 @@ Maybe:
   * add a `origin` option that supersedes `host`
 * [ ] add an event-based system to allow custom middleware to hook into different portions
   * make default spots for `requestMiddleware` and `responseMiddleware`
-* [ ] use ES Modules
+* [ ] use ES Modules - https://gist.github.com/sindresorhus/a39789f98801d908bbc7ff3ecc99d99c#how-can-i-move-my-commonjs-project-to-esm
 * [ ] use real js parser - not likely
 * [ ] use a real css parser - maybe?
