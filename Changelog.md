@@ -1,5 +1,14 @@
 Each version may be assumed to include dependency updates. Additionally, documentation, testing, formatting / linting, and some example changes may be omitted from the changelog.
 
+## v2.3.2
+* Bumped set-cookie-parser and to latest major version
+* Minor or patch version updates to several other dependencies
+
+## v2.3.1
+* improved examples
+* Several test & infrastructure improvements
+* dependency bumps
+
 ## v2.3.0
 * Wrap the browser `fetch()` api to ensure requests are sent through the proxy
 * Wrap the `history.pushState()` and `replaceState()` methods in the browser to prevent sites from breaking the URL
